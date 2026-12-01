@@ -4329,6 +4329,23 @@
         "conditions retour cadeaux",
         "30 novembre 2026"
       ]
+    },
+    {
+      "slug": "search-console-groupes-proprietes-perimetre-verification",
+      "themes": [
+        "groupes de propriétés Search Console lancés le 1er décembre 2026",
+        "perte de vérification et exclusion des métriques agrégées",
+        "comparaison SEO à périmètre constant entre propriétés web et plateformes"
+      ],
+      "keywords": [
+        "groupes de propriétés",
+        "property groups",
+        "périmètre constant Search Console",
+        "perte de vérification",
+        "clics agrégés",
+        "28 jours",
+        "1er décembre 2026"
+      ]
     }
   ],
   "excluded_angles": [
