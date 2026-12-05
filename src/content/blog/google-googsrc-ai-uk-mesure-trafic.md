@@ -35,6 +35,8 @@ Mon choix serait de conserver deux informations distinctes dans l'analyse : la p
 
 Je déconseille d'ajouter ce paramètre aux liens internes pour « aider » la mesure. Dans notre protocole, il doit rester un signal d'entrée observé. Le recopier partout brouillerait l'interprétation.
 
+Autre limite déduite du fonctionnement d'une URL : un lien copié avec son marqueur peut être partagé ailleurs. Sa présence ne certifie donc pas, à elle seule, un clic direct depuis Google. Je croiserais le segment avec le référent disponible et j'isolerais les origines ambiguës.
+
 Même prudence pour les tests manuels. Identifiez les visites de recette et écartez-les de vos analyses commerciales. Sinon, votre première conversion attribuée au nouveau segment risque d'être celle du développeur qui vérifie le formulaire. Ce serait un démarrage assez ridicule.
 
 ## Mesurer une contribution, sans extrapoler
