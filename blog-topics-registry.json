@@ -4362,6 +4362,22 @@
         "trafic IA Royaume-Uni",
         "5 décembre 2026"
       ]
+    },
+    {
+      "slug": "google-robots-txt-erreur-429-arret-crawl",
+      "themes": [
+        "correction documentaire Google du 2 décembre 2026 sur les erreurs robots.txt",
+        "traitement des réponses 429 et 5xx avec ou sans copie en cache",
+        "recette incident des limitations de requêtes sur robots.txt"
+      ],
+      "keywords": [
+        "robots.txt erreur 429",
+        "arrêt crawl 12 heures",
+        "robots.txt sans cache",
+        "erreurs DNS réseau robots.txt",
+        "limitation requêtes robots.txt",
+        "2 décembre 2026"
+      ]
     }
   ],
   "excluded_angles": [
