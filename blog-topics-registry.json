@@ -4411,6 +4411,22 @@
         "suggestions prix annonces Shopping",
         "7 décembre 2026"
       ]
+    },
+    {
+      "slug": "google-videos-explicites-bloquees-pages-categories",
+      "themes": [
+        "clarification Google du 9 décembre 2026 sur les vidéos explicites inaccessibles",
+        "risque de rétrogradation des pages catégories et galeries explicites sans vidéo",
+        "recette des accès aux fichiers vidéo distincte du contrôle des pages HTML"
+      ],
+      "keywords": [
+        "vidéos explicites bloquées",
+        "pages catégories explicites",
+        "allow-video-fetching",
+        "octets fichiers vidéo",
+        "24 vidéos testées",
+        "9 décembre 2026"
+      ]
     }
   ],
   "excluded_angles": [
