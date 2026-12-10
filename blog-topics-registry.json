@@ -4427,6 +4427,23 @@
         "24 vidéos testées",
         "9 décembre 2026"
       ]
+    },
+    {
+      "slug": "search-console-api-ia-reponse-vide-zero",
+      "themes": [
+        "données génératives dans API Search Console annoncées le 9 décembre 2026",
+        "distinction réponse vide, erreur de collecte et période hors couverture",
+        "contrat de données et recette des connecteurs de reporting IA"
+      ],
+      "keywords": [
+        "scope generativeAi",
+        "réponse vide API Search Console",
+        "zéro vs donnée indisponible",
+        "startRow pagination vide",
+        "historique 18 mai 2026",
+        "quatre états de collecte",
+        "9 décembre 2026"
+      ]
     }
   ],
   "excluded_angles": [
