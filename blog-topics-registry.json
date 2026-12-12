@@ -4460,6 +4460,22 @@
         "conditions éliminatoires produit",
         "10 décembre 2026"
       ]
+    },
+    {
+      "slug": "ga4-rapport-ia-conversions-attribution",
+      "themes": [
+        "rapport Generative AI GA4 annoncé le 10 décembre 2026",
+        "séparation des métriques de visibilité IA et des événements clés Analytics",
+        "prévention des faux taux de conversion par mélange de populations"
+      ],
+      "keywords": [
+        "GA4 Generative AI report",
+        "conversions IA non attribuables",
+        "métriques IA indépendantes",
+        "faux taux de conversion IA",
+        "CTR versus conversion",
+        "10 décembre 2026"
+      ]
     }
   ],
   "excluded_angles": [
