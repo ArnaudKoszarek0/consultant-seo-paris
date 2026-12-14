@@ -4492,6 +4492,24 @@
         "brief SEO 2027",
         "9 décembre 2026"
       ]
+    },
+    {
+      "slug": "google-qapage-compteurs-reponses-votes",
+      "themes": [
+        "ajout des exemples QAPage au programme UGC le 11 décembre 2026",
+        "séparation des réponses et commentaires dans answerCount",
+        "rattachement des votes et score agrégé Google upvoteCount",
+        "recette des compteurs communautaires sur dix discussions"
+      ],
+      "keywords": [
+        "QAPage compteurs",
+        "answerCount",
+        "upvoteCount",
+        "Comment vs Answer",
+        "score votes positifs négatifs",
+        "40 vérifications communautaires",
+        "11 décembre 2026"
+      ]
     }
   ],
   "excluded_angles": [

@@ -23,7 +23,7 @@ Même vigilance pour `upvoteCount`. [Schema.org le définit](https://schema.org/
 
 Dans notre exemple fictif, imaginons 9 votes sur la question et 23 sur une réponse. Je conserverais ces deux valeurs sur leurs objets respectifs. Reporter 32 partout rendrait les données incohérentes avec l'interface et empêcherait de comprendre quelle contribution a réellement été appréciée.
 
-Ma recommandation : documenter séparément le compteur de votes positifs et l'éventuel score net après votes négatifs. Puis vérifier le contrat attendu par chaque consommateur. Je refuserais une conversion silencieuse simplement parce que deux colonnes contiennent des entiers.
+Attention à la convention Google : son [guide QAPage](https://developers.google.com/search/docs/appearance/structured-data/qapage) demande le score agrégé quand les votes négatifs existent. Avec 8 votes positifs et 3 négatifs, la valeur attendue est 5. Je documenterais donc les compteurs bruts et leur conversion, plutôt que de me fier au seul nom du champ.
 
 ## Ne transformez pas toutes vos pages en QAPage
 
