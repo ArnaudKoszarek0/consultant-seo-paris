@@ -4510,6 +4510,22 @@
         "40 vérifications communautaires",
         "11 décembre 2026"
       ]
+    },
+    {
+      "slug": "ga4-deduplication-premier-montant-seo",
+      "themes": [
+        "déduplication multi-sources Analytics annoncée le 11 décembre 2026",
+        "montant initial conservé malgré un import ultérieur corrigé",
+        "recette en douze commandes et rapprochement des revenus SEO"
+      ],
+      "keywords": [
+        "GA4 déduplication achats",
+        "transaction_id multi-sources",
+        "insert-only import achats",
+        "montant initial incorrect",
+        "recette 12 commandes",
+        "11 décembre 2026"
+      ]
     }
   ],
   "excluded_angles": [
