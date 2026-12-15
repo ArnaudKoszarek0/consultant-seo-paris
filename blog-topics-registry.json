@@ -4526,6 +4526,22 @@
         "recette 12 commandes",
         "11 décembre 2026"
       ]
+    },
+    {
+      "slug": "google-business-profile-notifications-pubsub-report",
+      "themes": [
+        "report au 31 janvier 2027 de la vérification Pub/Sub annoncé le 15 décembre 2026",
+        "propriété du topic dans le projet OAuth Business Profile",
+        "continuité des notifications locales et migration interprojets"
+      ],
+      "keywords": [
+        "Pub/Sub Business Profile",
+        "PUBSUB_TOPIC_NOT_IN_CALLER_PROJECT",
+        "updateNotificationSetting",
+        "31 janvier 2027",
+        "vérification propriété topic",
+        "24 points de contrôle notifications"
+      ]
     }
   ],
   "excluded_angles": [
