@@ -4558,6 +4558,22 @@
         "confirmation 16 décembre 2026",
         "20 vérifications calendrier"
       ]
+    },
+    {
+      "slug": "merchant-center-livraison-tableau-seuils",
+      "themes": [
+        "tableaux avancés de livraison Merchant Center 50 lignes et 50 colonnes",
+        "recette des frontières tarifaires poids-prix en dix-huit paniers",
+        "priorité des exceptions produit et contrôle après synchronisation API"
+      ],
+      "keywords": [
+        "tableau livraison 50 × 50",
+        "seuils frais de port",
+        "18 paniers de contrôle",
+        "shipping price override",
+        "synchronisation tarifs transport",
+        "17 décembre 2026"
+      ]
     }
   ],
   "excluded_angles": [
