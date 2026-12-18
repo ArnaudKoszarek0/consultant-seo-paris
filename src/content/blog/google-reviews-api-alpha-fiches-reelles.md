@@ -5,7 +5,7 @@ date: "2026-12-18"
 tags: ["seo", "actualite"]
 ---
 
-La nouvelle **Business Profile Reviews API** est [relayée dans l'actualité SEO locale ce 18 décembre 2026](https://www.seroundtable.com/google-business-profiles-reviews-api-v1alpha-42790.html). Attention au calendrier : Google l'a annoncée le **8 décembre**, dans son [journal officiel des mises à jour](https://developers.google.com/my-business/content/latest-updates). Le sujet mérite mieux qu'une annonce sur l'automatisation des avis. Le piège opérationnel est ailleurs : cette API est en alpha, mais elle travaille sur de vraies fiches.
+La nouvelle **Business Profile Reviews API** est [relayée dans l'actualité SEO locale ce 18 décembre 2026](https://www.seroundtable.com/recap-12-18-2026-42793.html). Attention au calendrier : Google l'a annoncée le **8 décembre**, dans son [journal officiel des mises à jour](https://developers.google.com/my-business/content/latest-updates). Le sujet mérite mieux qu'une annonce sur l'automatisation des avis. Le piège opérationnel est ailleurs : cette API est en alpha, mais elle travaille sur de vraies fiches.
 
 Mon conseil aux agences est simple : préparez vos connecteurs, sans transformer les établissements de vos clients en terrain d'essai.
 
