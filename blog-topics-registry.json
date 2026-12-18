@@ -4574,6 +4574,23 @@
         "synchronisation tarifs transport",
         "17 décembre 2026"
       ]
+    },
+    {
+      "slug": "google-reviews-api-alpha-fiches-reelles",
+      "themes": [
+        "Business Profile Reviews API alpha et données réelles",
+        "isolation des écritures lors des tests des connecteurs avis",
+        "zéros renvoyés pour les établissements non vérifiés",
+        "recette en douze contrôles sans migration urgente depuis v4.9"
+      ],
+      "keywords": [
+        "Reviews API v1alpha",
+        "alpha sans sandbox",
+        "updateReply deleteReply",
+        "totalSize zéro fiche non vérifiée",
+        "12 contrôles connecteur avis",
+        "18 décembre 2026"
+      ]
     }
   ],
   "excluded_angles": [
