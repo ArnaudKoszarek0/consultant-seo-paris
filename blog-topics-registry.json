@@ -4591,6 +4591,21 @@
         "12 contrôles connecteur avis",
         "18 décembre 2026"
       ]
+    },
+    {
+      "slug": "google-business-profile-delai-visibilite-30-jours",
+      "themes": [
+        "délai de visibilité régulière des fiches nouvelles ou récemment validées",
+        "distinction validation présence et classement local",
+        "suivi en seize observations après confirmation de validation"
+      ],
+      "keywords": [
+        "Google Business Profile 30 jours",
+        "visibilité irrégulière fiche validée",
+        "5 jours ouvrés validation",
+        "16 observations Search Maps",
+        "19 décembre 2026"
+      ]
     }
   ],
   "excluded_angles": [
