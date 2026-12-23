@@ -4653,6 +4653,23 @@
         "6 essais attribution",
         "22 décembre 2026"
       ]
+    },
+    {
+      "slug": "search-console-mcp-acces-clients-lecture-seule",
+      "themes": [
+        "catalogue public MCP Search Console vérifié le 23 décembre 2026",
+        "séparation des propriétés clientes avant connexion des assistants",
+        "différence entre lecture seule et confidentialité des données SEO",
+        "recette d accès borné en six contrôles"
+      ],
+      "keywords": [
+        "Search Console MCP",
+        "sites_list query",
+        "webmasters.readonly",
+        "cloisonnement propriétés clientes",
+        "catalogue deux outils",
+        "23 décembre 2026"
+      ]
     }
   ],
   "excluded_angles": [
