@@ -4764,6 +4764,22 @@
         "référence documentaire vs règle nouvelle",
         "29 décembre 2026"
       ]
+    },
+    {
+      "slug": "github-pages-domaine-personnel-seo",
+      "themes": [
+        "distinction hébergement GitHub Pages et adresse github.io dans la veille du 30 décembre 2026",
+        "domaine personnalisé partagé par les sites de projets GitHub",
+        "recette des adresses de douze pages avant changement de domaine GitHub Pages"
+      ],
+      "keywords": [
+        "GitHub Pages SEO",
+        "github.io domaine personnalisé",
+        "hébergement conservé",
+        "domaine partagé entre dépôts",
+        "12 URL 48 valeurs",
+        "vérification domaine GitHub Pages"
+      ]
     }
   ],
   "excluded_angles": [
